@@ -1,11 +1,1 @@
 Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
-TMUS,170.31,0.72,1.15,4973860.0,60.2,0.4779,False,165.05,164.39,3.19,14.4,95.9,4.9,219.64,False,Engulfing,False,False,False,True,False,-0.23,True,True,False,False,166.9,175.42,3.0,2.0,1.5,29,4938.99,MODERATE,61.3
-NEE,85.73,0.86,1.23,10508990.0,62.2,-0.1,False,84.07,82.8,1.97,29.8,95.4,1.49,96.59,False,,False,False,True,True,False,0.0,True,True,False,False,84.49,87.96,2.6,1.45,1.8,80,6858.4,WEAK,54.2
-FAST,53.49,1.19,1.13,7382840.0,53.6,-0.1809,False,53.05,52.09,0.83,15.4,82.1,1.31,56.27,True,,False,False,True,True,False,0.06,True,True,False,False,52.62,55.09,2.99,1.63,1.84,114,6097.86,WEAK,48.7
-PEG,75.31,0.9,1.17,2590670.0,58.7,-0.0716,False,74.35,73.44,1.29,17.5,92.4,1.2,85.4,False,,False,False,True,True,False,0.35,True,True,False,False,74.58,77.11,2.39,0.97,2.47,136,10242.16,WEAK,47.7
-AMZN,262.48,1.45,1.18,47821850.0,53.8,-0.2887,False,256.97,256.27,2.15,9.0,95.9,10.35,287.2,False,,False,False,True,True,False,-1.75,True,True,False,False,257.23,270.35,3.0,2.0,1.5,19,4987.12,WEAK,46.1
-GOOG,296.6,1.65,1.11,27353880.0,53.4,3.3295,False,286.52,304.05,3.52,21.7,77.5,11.57,403.96,False,,False,False,True,False,False,-0.0,True,True,False,False,291.25,305.5,3.0,1.8,1.66,18,5338.8,WEAK,43.6
-CSCO,101.68,3.62,1.1,22831810.0,53.0,0.8739,False,98.48,102.81,3.25,22.0,89.9,3.8,129.38,False,,False,False,True,False,True,1.13,True,True,False,False,99.65,104.73,3.0,2.0,1.5,49,4982.32,WEAK,42.3
-EXC,45.77,-0.35,1.21,8214450.0,53.2,-0.1185,False,45.74,44.85,0.07,23.1,58.3,0.79,49.7,False,,False,False,False,True,False,-0.35,True,True,False,False,45.35,46.95,2.58,0.92,2.81,238,10893.26,WEAK,36.3
-SPGI,460.46,-0.34,1.19,1316920.0,55.2,-1.4557,False,456.22,444.65,0.93,31.2,11.2,10.35,517.78,False,,False,True,False,True,False,-0.05,False,True,False,False,459.59,474.27,3.0,0.19,15.87,114,52492.44,WEAK,32.2
-SNPS,435.92,2.0,1.27,1567200.0,48.9,-1.1556,False,435.73,441.36,0.04,21.2,88.5,19.11,539.48,False,,False,False,True,False,False,0.38,True,True,False,False,427.2,449.0,3.0,2.0,1.5,11,4795.12,WEAK,30.4
