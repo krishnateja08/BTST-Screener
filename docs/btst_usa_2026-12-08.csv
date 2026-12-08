@@ -1,9 +1,10 @@
 Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
 CMCSA,25.16,2.9,1.62,28395160.0,55.4,-0.1486,False,24.88,24.18,1.14,28.6,70.8,0.73,31.56,False,,False,False,True,True,True,1.27,True,True,False,False,24.66,25.91,2.98,1.99,1.5,200,5032.0,WEAK,47.6
-MAR,425.82,0.66,1.15,1377980.0,61.3,-1.0652,False,418.57,402.17,1.73,27.0,59.7,8.2,432.56,True,,False,False,True,True,False,0.46,False,True,False,False,423.21,438.13,2.89,0.61,4.72,38,16181.16,WEAK,38.2
-WEC,119.22,-0.08,1.33,2301140.0,64.6,-0.2167,False,117.24,113.57,1.69,44.8,35.9,1.89,121.5,True,,False,False,True,True,False,0.5,False,True,False,False,118.77,122.06,2.38,0.38,6.31,222,26466.84,WEAK,38.2
+RBLX,64.5,7.97,2.53,9733370.0,71.9,1.1892,False,54.5,51.1,18.34,25.0,50.8,3.52,99.98,False,,False,True,True,True,False,10.5,True,True,False,False,63.21,66.44,3.01,2.0,1.5,77,4966.5,WEAK,40.3
+MAR,425.82,0.66,1.15,1377980.0,61.3,-1.0652,False,418.57,402.17,1.73,27.0,59.6,8.2,432.56,True,,False,False,True,True,False,0.46,False,True,False,False,423.21,438.13,2.89,0.61,4.72,38,16181.16,WEAK,38.2
+WEC,119.22,-0.08,1.33,2301140.0,64.6,-0.2167,False,117.24,113.57,1.69,44.8,35.7,1.89,121.5,True,,False,False,True,True,False,0.5,False,True,False,False,118.77,122.06,2.38,0.38,6.31,222,26466.84,WEAK,38.2
 VZ,48.72,0.56,1.26,19807100.0,66.3,0.1707,False,46.95,46.32,3.77,13.5,9.7,1.08,50.88,True,,False,True,True,True,False,2.17,True,True,False,False,48.63,50.18,3.0,0.18,16.22,1111,54127.92,WEAK,38.1
 CHTR,160.02,6.47,1.27,3502860.0,69.7,1.3065,False,141.09,132.35,13.42,38.2,88.8,7.79,254.11,False,,False,False,True,True,False,0.21,True,True,True,False,156.82,164.82,3.0,2.0,1.5,31,4960.62,WEAK,34.7
-MO,79.22,-0.08,1.19,7509130.0,62.5,0.1602,False,76.7,74.76,3.29,16.8,24.0,1.69,80.31,True,,False,True,True,True,False,0.74,False,True,False,False,78.88,81.6,3.0,0.43,7.0,294,23290.68,WEAK,33.7
-RBLX,64.5,7.97,2.4,9731010.0,71.9,1.1892,False,54.5,51.1,18.34,25.0,50.8,3.52,99.98,False,,False,True,True,True,False,10.5,True,True,True,False,63.21,66.44,3.01,2.0,1.5,77,4966.5,WEAK,28.2
+MO,79.22,-0.08,1.26,7509130.0,62.5,0.1602,False,76.7,74.76,3.29,16.8,24.3,1.69,80.31,True,,False,True,True,True,False,0.74,False,True,False,False,78.87,81.6,3.0,0.44,6.8,285,22577.7,WEAK,33.7
 T,22.98,0.35,1.21,43112050.0,56.5,0.0943,False,22.63,22.78,1.57,13.8,5.7,0.57,28.43,False,,False,True,True,False,False,2.18,True,True,False,False,22.95,23.67,3.0,0.13,23.0,3333,76592.34,WEAK,27.1
+CL,98.69,-0.39,1.1,5191050.0,54.8,-0.3254,False,98.06,95.47,0.64,20.7,12.7,2.04,101.81,True,,False,True,True,True,False,1.04,False,True,False,False,98.44,101.65,3.0,0.25,11.84,399,39377.31,WEAK,22.4
