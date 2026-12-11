@@ -1,0 +1,2 @@
+Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
+ABBV,293.04,0.51,1.14,5786940.0,56.0,-0.2668,False,289.85,283.95,1.1,16.5,93.9,6.24,302.98,True,,False,False,True,True,False,-0.43,False,True,False,False,287.67,301.83,3.0,1.83,1.64,18,5274.72,WEAK,40.8
