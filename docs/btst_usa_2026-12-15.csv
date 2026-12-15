@@ -1,0 +1,11 @@
+Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
+SNPS,453.55,4.26,1.28,2380370.0,55.1,4.2773,False,433.97,438.21,4.51,19.1,75.8,21.15,539.48,False,Engulfing,False,False,True,True,False,-1.13,False,True,False,False,444.48,467.16,3.0,2.0,1.5,11,4989.05,WEAK,43.3
+MCD,287.52,1.32,1.26,4006900.0,67.6,-0.1925,False,278.61,269.03,3.2,31.0,73.9,5.22,332.86,False,,False,False,True,True,True,1.07,True,True,False,False,283.67,295.36,2.73,1.34,2.04,25,7188.0,WEAK,42.4
+PEP,138.81,3.61,1.64,8469630.0,52.4,-0.6982,False,138.01,136.94,0.58,16.3,92.6,2.99,164.65,False,,False,False,True,True,True,1.19,False,True,False,False,136.03,142.97,3.0,2.0,1.5,35,4858.35,WEAK,41.0
+VZ,48.54,1.27,1.15,20892980.0,61.3,0.0354,False,47.5,46.69,2.18,14.4,69.2,1.07,50.88,True,,False,False,True,True,True,1.19,False,True,False,False,47.91,50.0,3.01,1.3,2.32,158,7669.32,WEAK,40.3
+V,428.69,-0.17,1.33,6152100.0,55.0,-0.5558,False,426.36,412.74,0.55,25.6,10.7,8.05,441.49,True,,False,False,True,True,False,0.03,False,True,False,False,428.3,440.77,2.82,0.09,30.97,256,109744.64,WEAK,34.2
+AMT,189.51,0.16,1.32,2524140.0,56.2,0.4174,False,186.56,183.65,1.58,13.5,14.3,4.29,202.5,False,,False,True,True,True,False,0.5,False,True,False,False,189.12,195.2,3.0,0.21,14.59,256,48514.56,WEAK,31.4
+TJX,138.39,2.4,1.24,7064590.0,50.9,-0.2775,False,137.7,138.42,0.5,10.9,74.3,4.02,168.87,False,Morning Star,False,False,True,False,True,1.23,True,True,False,False,135.62,142.54,3.0,2.0,1.5,36,4982.04,WEAK,30.3
+RTX,205.13,-0.44,1.2,3697670.0,59.7,0.4291,False,201.37,198.25,1.87,16.8,36.1,4.12,225.56,False,,False,True,True,True,False,0.4,False,True,False,False,204.06,211.28,3.0,0.52,5.75,93,19077.09,WEAK,28.4
+CSCO,119.01,1.22,1.11,28142940.0,67.2,2.3946,False,108.09,106.18,10.1,30.1,21.3,4.76,129.38,False,,False,True,True,True,False,1.27,False,True,True,False,117.53,122.58,3.0,1.24,2.41,67,7973.67,WEAK,23.0
+PLD,127.13,1.48,1.1,3603320.0,49.6,-0.0005,False,127.0,128.52,0.11,10.1,67.7,2.39,152.14,False,,False,False,True,False,True,1.06,False,True,False,False,125.33,130.72,2.82,1.42,1.99,55,6992.15,WEAK,10.7
