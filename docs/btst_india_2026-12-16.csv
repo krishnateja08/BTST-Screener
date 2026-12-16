@@ -1,0 +1,2 @@
+Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
+SIEMENS,3749.1,1.28,1.86,183269.0,59.2,3.8168,False,3663.1,3651.01,2.35,12.8,38.5,94.23,4149.4,False,,False,True,True,True,False,0.0,False,False,False,False,3701.6,3861.57,3.0,1.27,2.37,105,393655.51,WEAK,28.7
