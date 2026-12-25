@@ -1,0 +1,4 @@
+Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
+PEG,75.02,1.0,1.19,3593530.0,57.9,0.0063,True,73.76,73.31,1.71,17.5,76.1,1.25,84.65,False,,False,False,True,True,False,0.46,True,True,False,False,74.51,76.9,2.51,0.68,3.69,196,14703.92,WEAK,53.6
+RBLX,76.75,1.75,1.59,11911490.0,72.4,0.6335,False,67.39,59.23,13.89,43.9,74.3,3.74,91.09,False,,False,False,True,True,False,-0.22,True,True,True,False,75.22,79.05,3.0,1.99,1.5,65,4988.75,WEAK,38.4
+CSCO,131.09,0.36,1.19,36495410.0,74.9,1.8554,False,117.99,111.32,11.1,39.4,47.6,4.53,132.4,True,Engulfing,False,True,False,True,False,-0.2,True,True,True,False,129.9,135.02,3.0,0.91,3.3,84,11011.56,WEAK,35.8
