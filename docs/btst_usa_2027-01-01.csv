@@ -1,0 +1,2 @@
+Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
+PANW,522.92,3.0,1.26,6431410.0,76.1,2.8612,False,466.22,422.19,12.16,33.5,34.6,21.51,535.85,True,,False,True,True,True,True,1.83,False,True,True,False,516.09,538.61,3.0,1.31,2.3,14,7320.88,WEAK,23.6
