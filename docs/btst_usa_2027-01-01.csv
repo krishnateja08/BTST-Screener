@@ -1,2 +1,6 @@
 Symbol,Close,Change%,Volume_Ratio,Avg_Vol,RSI,MACD_Hist,MACD_Crossover,EMA20,EMA50,EMA_Dist%,ADX,Range_Pos%,ATR,52W_High,Near_52W_High,Candle,Marubozu,FinalHrFade,RS_Beat,Weekly_Align,Gap_Up,Gap_Pct,Sector_Align,Breadth_OK,Entry_Overextended,Has_Earnings,Stop_Loss,Target,Target%,SL%,RR_Ratio,Shares,Position_Value,Conviction,BTST_Score
-PANW,522.92,3.0,1.26,6431410.0,76.1,2.8612,False,466.22,422.19,12.16,33.5,34.6,21.51,535.85,True,,False,True,True,True,True,1.83,False,True,True,False,516.09,538.61,3.0,1.31,2.3,14,7320.88,WEAK,23.6
+CVX,215.87,1.29,1.65,7645890.0,60.1,1.9132,False,208.82,209.44,3.38,18.2,100.0,3.84,234.53,False,Hammer,False,False,True,True,True,0.91,True,True,False,False,213.26,221.63,2.67,1.21,2.21,38,8203.06,MODERATE,61.0
+XOM,163.73,1.19,1.55,14269270.0,57.8,1.4558,False,159.34,161.39,2.75,17.8,100.0,2.93,187.32,False,Hammer,False,False,True,True,True,1.1,True,True,False,False,162.01,168.13,2.69,1.05,2.56,58,9496.34,MODERATE,60.0
+COP,139.42,0.74,1.16,6377150.0,59.1,1.2788,False,135.04,135.09,3.24,18.0,49.0,2.94,153.27,False,,False,False,True,True,False,1.25,True,True,False,False,138.42,143.6,3.0,0.72,4.18,100,13942.0,WEAK,42.2
+META,703.13,-0.29,1.19,11763410.0,56.3,0.7436,False,692.27,669.32,1.57,23.9,83.7,21.06,779.22,False,,False,False,True,True,False,-0.16,False,True,False,False,693.25,724.22,3.0,1.41,2.13,10,7031.3,WEAK,40.8
+EOG,149.2,-0.17,1.14,3494830.0,54.7,1.1526,False,146.68,147.73,1.72,16.5,9.6,3.22,165.93,False,,False,True,True,True,False,1.27,True,True,False,False,148.95,153.68,3.0,0.17,17.92,400,59680.0,WEAK,27.3
